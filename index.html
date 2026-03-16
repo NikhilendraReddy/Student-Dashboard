@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Management Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h2>Student Panel</h2>
+
+<ul>
+<li>Dashboard</li>
+<li>Students</li>
+<li>Reports</li>
+<li>Settings</li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<main class="main">
+
+<header>
+
+<h1>Student Management System</h1>
+
+<div class="header-actions">
+
+<input type="text" id="search" placeholder="Search student...">
+
+<button id="themeToggle">Toggle Theme</button>
+
+</div>
+
+</header>
+
+<!-- FORM -->
+
+<section class="form-card">
+
+<h2>Add / Edit Student</h2>
+
+<div id="error"></div>
+
+<form id="studentForm">
+
+<input type="text" id="name" placeholder="Student Name">
+
+<input type="text" id="email" placeholder="Email">
+
+<input type="text" id="course" placeholder="Course">
+
+<input type="text" id="enroll" placeholder="Enrollment Number">
+
+<button type="submit">Save Student</button>
+
+</form>
+
+</section>
+
+<!-- TABLE -->
+
+<section class="table-card">
+
+<h2>Student Records</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>#</th>
+<th>Name</th>
+<th>Email</th>
+<th>Course</th>
+<th>Enrollment</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
